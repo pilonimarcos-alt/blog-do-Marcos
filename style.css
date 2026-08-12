@@ -1,0 +1,19 @@
+reader {
+    background-color: black;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+main {
+    background-color: rgb(2, 2, 61);
+    color: mediumblue;
+    display: flex;
+}
+
+img{
+    heigth: 120px;
+    width: 120px;
+}
